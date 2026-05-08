@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/Services/">
+    <Project Path="PlatformProperties/PlatformProperties.csproj" Id="b182d788-13c6-4f7a-87c1-6020f5ab7f08" />
+    <Project Path="ServiceInterfaces/ServiceInterfaces.csproj" Id="f6d77a9f-fb63-48e2-96cf-a0c996b9ef3f" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Build.targets" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+  </Folder>
+  <Folder Name="/ViewModel/">
+    <Project Path="ViewModels/ViewModels.csproj" Id="68c1b6fe-0c83-483b-8f43-1adf0e43dc6a" />
+  </Folder>
+  <Project Path="UnoVersionValidation/UnoVersionValidation.csproj">
+    <Deploy />
+  </Project>
+</Solution>

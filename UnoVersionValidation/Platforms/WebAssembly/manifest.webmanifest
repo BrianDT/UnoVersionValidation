@@ -1,0 +1,10 @@
+{
+  "background_color": "#ffffff",
+  "description": "UnoVersionValidation",
+  "display": "standalone",
+  "name": "UnoVersionValidation",
+  "short_name": "UnoVersionValidation",
+  "start_url": "/index.html",
+  "theme_color": "#ffffff",
+  "scope": "/"
+}
