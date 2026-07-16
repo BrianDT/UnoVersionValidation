@@ -25,6 +25,11 @@
       SkiaRenderer;
     </UnoFeatures>
   </PropertyGroup>
+  <PropertyGroup Condition="'$(TargetFramework)'=='net10.0-ios'">
+    <ProvisioningType>automatic</ProvisioningType>
+    <CodesignProvision>VS: WildCard Development</CodesignProvision>
+    <CodesignKey>Apple Development: Created via API (828L2Z4AP4)</CodesignKey>
+  </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\PlatformProperties\PlatformProperties.csproj" />
     <ProjectReference Include="..\ServiceInterfaces\ServiceInterfaces.csproj" />
